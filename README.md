@@ -119,7 +119,41 @@ IMPORANT NOTE: Please refer to the "Steps" section, which is followed after this
 
 <img width="1920" height="1200" alt="Screenshot (6704)" src="https://github.com/user-attachments/assets/0830e97d-dff1-4359-aff4-9c6c22a0e543" />
 
-<img width="1920" height="1200" alt="Screenshot (6705)" src="https://github.com/user-attachments/assets/559fdd5c-2f5b-4423-863d-6607661f50b6" />
+### 2. MDE device onboarding screenshot.
+
+
+<img width="1920" height="1200" alt="Screenshot (6707)" src="https://github.com/user-attachments/assets/766a2478-9a72-4f16-a019-3b114f2316e7" />
+
+<img width="1920" height="1200" alt="Screenshot (6708)" src="https://github.com/user-attachments/assets/2bf04c1c-bc86-4524-a08e-a2a239f1c725" />
+
+<img width="1920" height="1200" alt="Screenshot (6709)" src="https://github.com/user-attachments/assets/377f1e16-6e9e-4c13-9e31-9ecd77f2322a" />
+
+<img width="1920" height="1200" alt="Screenshot (6710)" src="https://github.com/user-attachments/assets/3ee6fc29-7e3a-4868-a5bf-cf3f682d6c04" />
+
+<img width="1920" height="1200" alt="Screenshot (6711)" src="https://github.com/user-attachments/assets/74ede71b-8474-4e3c-b82a-316d2d131b3b" />
+
+<img width="1920" height="1200" alt="Screenshot (6712)" src="https://github.com/user-attachments/assets/d40875a4-74df-43d4-aa05-600957579913" />
+
+<img width="1920" height="1200" alt="Screenshot (6713)" src="https://github.com/user-attachments/assets/64ffd326-7dac-4666-b4a1-16fb957a8153" />
+
+<img width="1920" height="1200" alt="Screenshot (6714)" src="https://github.com/user-attachments/assets/a9524f3d-92ee-478d-9615-913c2673cf51" />
+
+<img width="1920" height="1200" alt="Screenshot (6715)" src="https://github.com/user-attachments/assets/6f4fa321-86bd-4657-9706-4e9b2fc854c2" />
+
+<img width="1920" height="1200" alt="Screenshot (6716)" src="https://github.com/user-attachments/assets/31029c05-0c11-4260-9148-32b38ebf9f8a" />
+
+<img width="1920" height="1200" alt="Screenshot (6717)" src="https://github.com/user-attachments/assets/9f84785d-26d3-4c63-b152-f2632d51a276" />
+
+<img width="1920" height="1200" alt="Screenshot (6718)" src="https://github.com/user-attachments/assets/9e99b7fa-9d9d-4d47-8cea-8c8b4263e258" />
+
+<img width="1920" height="1200" alt="Screenshot (6719)" src="https://github.com/user-attachments/assets/e10aeb2c-a9a4-4b27-893b-4ca315a288a8" />
+
+<img width="1920" height="1200" alt="Screenshot (6720)" src="https://github.com/user-attachments/assets/3470d586-e1c1-4160-b3fd-13e1ecbff1a1" />
+
+
+
+
+
 
 
 
