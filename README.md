@@ -150,6 +150,111 @@ IMPORANT NOTE: Please refer to the "Steps" section, which is followed after this
 
 <img width="1920" height="1200" alt="Screenshot (6720)" src="https://github.com/user-attachments/assets/3470d586-e1c1-4160-b3fd-13e1ecbff1a1" />
 
+### 3. Security alert screenshot.
+
+<img width="940" height="201" alt="image" src="https://github.com/user-attachments/assets/5c37278b-1135-431e-a930-0906d18ecde1" />
+
+<img width="821" height="534" alt="image" src="https://github.com/user-attachments/assets/516b2d68-e925-444c-a589-66d0f71820a3" />
+
+Assign the alert under your name:
+
+<img width="940" height="457" alt="image" src="https://github.com/user-attachments/assets/4730989b-8942-4a40-92fc-faa6683830f1" />
+
+<img width="940" height="588" alt="image" src="https://github.com/user-attachments/assets/d5f9eb3c-3731-4340-9f42-e746e4949564" />
+
+<img width="940" height="588" alt="image" src="https://github.com/user-attachments/assets/a512f066-8e44-4c34-ba81-cb556c74ca4d" />
+
+<img width="940" height="588" alt="image" src="https://github.com/user-attachments/assets/6f78d1c2-a70f-491f-b4a4-7010f78ea720" />
+
+<img width="940" height="588" alt="image" src="https://github.com/user-attachments/assets/d91691d3-6bc1-4e48-a67e-d5dec5b8bdc3" />
+
+### 4. Alert timeline and process investigation.
+
+<img width="940" height="588" alt="image" src="https://github.com/user-attachments/assets/9b6417d8-b0e2-456a-8276-dcfb2553a52b" />
+
+<img width="940" height="588" alt="image" src="https://github.com/user-attachments/assets/a1ce1a31-b620-4ecd-9498-424bacb5b90c" />
+
+<img width="940" height="588" alt="image" src="https://github.com/user-attachments/assets/049d39e5-f05b-4059-85fd-13ea09645e80" />
+
+<img width="940" height="588" alt="image" src="https://github.com/user-attachments/assets/43f32f9c-91bc-47ee-b660-951f233a45b3" />
+
+<img width="940" height="588" alt="image" src="https://github.com/user-attachments/assets/1fdae89e-5a6e-46ca-8cc2-9bc9d0604e08" />
+
+<img width="940" height="588" alt="image" src="https://github.com/user-attachments/assets/11d0cf7c-6b44-46a4-98d8-3200bdc65905" />
+
+<img width="940" height="588" alt="image" src="https://github.com/user-attachments/assets/b9ac35b0-0d3d-4642-a0a5-27631205745a" />
+
+<img width="940" height="588" alt="image" src="https://github.com/user-attachments/assets/73a6bd42-24c7-45fa-99cb-6d9b70bcb142" />
+
+<img width="940" height="588" alt="image" src="https://github.com/user-attachments/assets/b7ea7fc7-2e8b-4fb7-8fef-ba1ae7d3bf1f" />
+
+User – Administrator
+
+Device - ec2amaz-qp2jpfa
+File path - C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+
+SHA1 - b7a45478a19f9f084698611e89dfe354270cfcd3
+
+File size - 491.52 KB
+
+Virus Total detection ratio – 0/69
+
+### Analysis:
+
+During investigation, the alert timeline showed that cmd.exe (PID: 6024) initiated a PowerShell process (PID: 8056).
+
+The PowerShell command line contained the following suspicious execution parameters:
+
+•	-ExecutionPolicy Bypass: Bypasses the configured PowerShell execution policy.
+
+•	-WindowStyle Hidden: Executes PowerShell with a hidden window.
+
+•	$ErrorActionPreference = 'silentlycontinue': Suppresses non-terminating error messages.
+
+•	System.Net.WebClient: Uses the .NET WebClient class to download a file.
+
+•	DownloadFile: Attempts to download an executable named invoice.exe.
+
+•	Start-Process: Attempts to execute the downloaded executable.
+
+The command referenced hxxp[://]127[.]0[.]0[.]1/1[.]exe as the download source and C:\test-WDTAP-test\invoice.exe as the destination path.
+
+### Additional observations:
+
+•	The PowerShell process was executed with High integrity level.
+
+•	The associated user was EC2AMAZ-QP2JPFA\Administrator.
+
+•	The PowerShell executable was located in the legitimate Windows System32 directory.
+
+•	Its digital signature was verified as Microsoft Windows.
+
+•	VirusTotal showed a detection ratio of 0/69 for the PowerShell executable.
+
+•	The alert also contained a remote execution indicator, with the remote session initiator IP recorded as 10.81.85.182.
+
+### Action Taken:
+
+Investigated and analysed the MDE alert generated during the controlled PowerShell detection test in the AWS EC2 home lab.
+
+Confirmed that the suspicious PowerShell command was intentionally executed to validate Microsoft Defender for Endpoint detection and alert generation capabilities.
+
+The command demonstrated suspicious behaviours, including execution policy bypass, hidden PowerShell execution, an executable download attempt and a subsequent process execution attempt.
+
+The activity was identified as expected test activity rather than an actual security incident.
+
+### Next step:
+
+No further remediation was required for this controlled test, subject to verification that no unintended executable was downloaded or executed and that no additional suspicious activity occurred.
+
+Final disposition: Benign Positive – Authorized Security Testing.
+
+Closure reason: Alert generated by an intentionally executed PowerShell detection test for home lab validation.
+
+
+
+
+
 
 
 
