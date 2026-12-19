@@ -72,3 +72,11 @@ Investigated the alert, reviewed the process activity and identified the suspici
 •	Virus Total results.
 
 •	Investigation and closure notes.
+
+IMPORANT NOTE: Please refer to the "Steps" section, which is followed after this, to see the AWS EC2 instance screenshots, MDE device onboarding screenshot, Security alert screenshot, Alert timeline and process investigation, Virus Total results and Investigation and closure notes.
+
+
+
+
+
+
