@@ -1,4 +1,4 @@
-# HOME-SOC-THREAT-DETECTION-LAB
+<img width="1920" height="1200" alt="Screenshot (6704)" src="https://github.com/user-attachments/assets/ebd5557c-3c26-4535-9c3b-2bc641c9df95" /># HOME-SOC-THREAT-DETECTION-LAB
 
 ## Why I built it:
 
@@ -113,9 +113,13 @@ IMPORANT NOTE: Please refer to the "Steps" section, which is followed after this
 
 <img width="1920" height="1200" alt="Screenshot (6701)" src="https://github.com/user-attachments/assets/9310f747-483a-4b82-95ba-5f8e51ca914a" />
 
+<img width="1920" height="1200" alt="Screenshot (6702)" src="https://github.com/user-attachments/assets/62dd3d55-dc17-4782-b748-ccdf768f4f48" />
 
+<img width="1920" height="1200" alt="Screenshot (6703)" src="https://github.com/user-attachments/assets/7d74a8a8-439b-4fcb-aba9-247987e3d911" />
 
+<img width="1920" height="1200" alt="Screenshot (6704)" src="https://github.com/user-attachments/assets/0830e97d-dff1-4359-aff4-9c6c22a0e543" />
 
+<img width="1920" height="1200" alt="Screenshot (6705)" src="https://github.com/user-attachments/assets/559fdd5c-2f5b-4423-863d-6607661f50b6" />
 
 
 
