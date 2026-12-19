@@ -1,4 +1,4 @@
-<img width="1920" height="1200" alt="Screenshot (6704)" src="https://github.com/user-attachments/assets/ebd5557c-3c26-4535-9c3b-2bc641c9df95" /># HOME-SOC-THREAT-DETECTION-LAB
+# HOME-SOC-THREAT-DETECTION-LAB
 
 ## Why I built it:
 
